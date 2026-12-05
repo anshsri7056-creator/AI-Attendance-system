@@ -221,6 +221,7 @@ Explore the deployed application:
 
 **Developed by:** ASHISH SRIVASTAVA
 LINKEDIN;-www.linkedin.com/in/ashish-srivastava-59b326347
+INSTAGRAM :-https://www.instagram.com/ashish_srivastava8292?evlk=eXl6MjhiM2NhYzFj
 
 **GitHub:** [anshsri7056-creator](https://github.com/anshsri7056-creator)
 
